@@ -1,0 +1,253 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: rgb(204, 204, 240);
+    cursor: pointer;
+}
+
+nav ul {
+    display: flex;
+    justify-content: space-between;
+}
+
+nav li {
+    list-style: none;
+    margin-left: 15px;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+}
+
+
+nav {
+    display: flex;
+    justify-content: space-around;
+    background-color: rgb(62, 101, 172);
+    color: white;
+    align-items: center;
+    height: 40px;
+    font-size: 13px;
+}
+nav h1{
+    color: gold;
+}
+
+nav img{
+    width: 30px;
+    height: 30px;
+    border-radius: 15px;
+}
+.navp{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+.navp p{
+    padding-right: 10px;
+}
+
+/*main content section*/
+
+.main {
+    background-color: white;
+    width: 210px;
+    height: 300px;
+    margin-top: 10px;
+    font-size: 13px;
+    border-radius: 5px;
+}
+
+.main li {
+    list-style: none;
+    margin: 20px;
+
+}
+
+.main li a {
+    text-decoration: none;
+    color: rgb(105, 102, 102);
+}
+.main li:hover{
+    background-color: blue;
+    color: white;
+    width: 150px;
+    height: 30px;
+    border-radius: 5px;
+    text-align: center;
+    padding-top: 5px;
+    margin-left: 10px;
+    font-weight: bold;
+
+}
+
+
+.sell {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 5px;
+}
+
+.sel {
+
+    margin-top: 5px;
+    width: 980px;
+}
+
+.firrow {
+    background-color: white;
+    border-radius: 5px;
+}
+
+.fil {
+    display: flex;
+    justify-content: space-between;
+    width: auto;
+    margin-top: 6px;
+}
+.fil h2{
+    padding-left: 20px;
+    margin-left: 40px;
+}
+.fil p{
+    padding-right: 10px;
+    margin-right: 40px;
+}
+
+.profile {
+    display: flex;
+    justify-content: space-around;
+    padding-bottom: 10px;
+}
+
+.profile img {
+    width: 40px;
+    height: 40px;
+    border-radius: 20px;
+}
+.para{
+    font-size: 12px;
+    line-height: 1px;
+    color: grey;
+    font-weight: bold;
+}
+
+.pic {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.secrow {
+    background-color: white;
+    margin-top:1px;
+    width: auto;
+    padding-top: 3px;
+    border-radius: 5px;
+}
+.secrow h2{
+    color: blue;
+    margin-left: 50px;
+    padding-top: 10px;
+}
+
+
+.complcrd {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 10px;
+}
+
+.crd {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin: 30px;
+}
+
+.card {
+    background-color: blue;
+    height: 100px;
+    width: 150px;
+    margin-right: 20px;
+    border-radius: 10px;
+}
+.log h3{
+    color: grey;
+}
+
+.logp{
+    color: rgb(4, 0, 255);
+}
+.lat{
+    background-color:white;
+    margin-top:5px;
+    border-radius: 5px;
+    padding: 5px;
+}
+.lat h3{
+    margin-left: 50px;
+    color: blue;
+}
+
+.lat .inp input{
+    width: 770px;
+    height: 30px;
+    margin-left: 30px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    border: solid 1px grey;
+}
+.lat .inp button{
+    width: 100px;
+    height: 30px;
+    margin-left: 10px;
+    margin-bottom: 10px;
+    border-radius: 10px;
+    border: none;
+    background-color: blue;
+    color: white;
+}
+.lat .inp button:hover{
+    background-color: gray;
+    color: blue;
+}
+
+.lat .inp ::placeholder{
+    padding-left: 20px;
+}
+.box{
+    margin-top: 1px;
+    background-color: white;
+    color: grey;
+    display: flex;
+    justify-content: space-around;
+    border-radius: 5px;
+}
+.bbox .mbox{
+    width: 200px;
+    height: 100px;
+    background-color: blue;
+    border-radius: 5px;
+}
+.bbox{
+    margin: 20px;
+}
+.fa-fire{
+    color: gold;
+}
+.fa-plug-circle-minus{
+    font-size: 60px;
+    color: white;
+    margin: 20px;
+    padding-left: 20px;
+}
+.fa-newspaper{
+    font-size: 60px;
+    color: white;
+    margin: 20px;
+    padding-left: 20px; 
+}
